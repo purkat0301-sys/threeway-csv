@@ -1,0 +1,4 @@
+po_number,sku,qty,receipt_id
+PO-100,WIDGET-A,10,GR-1
+PO-100,WIDGET-B,4,GR-1
+PO-200,GADGET-C,15,GR-2

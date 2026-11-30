@@ -1,0 +1,7 @@
+PO 4 line(s), receipts 3, invoices 5: 1 matched, 6 exception(s)
+  PO-100 / WIDGET-B: error: price-var: PO unit price 12.50, invoice unit price 13.00
+  PO-100 / WIDGET-B: error: amount-var: PO amount 50.00, invoice amount 52.00
+  PO-100 / WIDGET-B: error: tax-var: PO tax 5.00, invoice tax 5.20
+  PO-200 / GADGET-C: error: qty-short: ordered 20, received 15
+  PO-200 / GADGET-D: error: missing-receipt: ordered 8, no goods receipt
+  PO-300 / ORPHAN-E: error: missing-po: receipt or invoice has this line, but the purchase order does not

@@ -1,0 +1,4 @@
+po_number,sku,qty,unit_price,amount,tax
+PO-100,WIDGET-A,10,5.00,50.00,5.00
+PO-100,WIDGET-B,2,12.50,25.00,2.50
+PO-100,WIDGET-B,2,12.50,25.00,2.50

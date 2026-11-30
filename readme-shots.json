@@ -1,0 +1,28 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": [
+        "threeway-csv",
+        "examples/po.csv",
+        "examples/receipts.csv",
+        "examples/invoices.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 120,
+      "title": "threeway-csv examples/po.csv examples/receipts.csv examples/invoices.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": [
+        "threeway-csv",
+        "examples/po-clean.csv",
+        "examples/receipts-clean.csv",
+        "examples/invoices-clean.csv"
+      ],
+      "expect_exit": 0,
+      "cols": 110,
+      "title": "threeway-csv examples/po-clean.csv examples/receipts-clean.csv examples/invoices-clean.csv"
+    }
+  ]
+}
